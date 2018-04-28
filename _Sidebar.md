@@ -1,6 +1,6 @@
 ## Creazione pagina
 
-### Creazione mappa
+### Creazione mappe
 * Codice di template<br>
 * Customize queries<br>
 * Customize map style<br>
