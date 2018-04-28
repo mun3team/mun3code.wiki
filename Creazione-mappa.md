@@ -1,4 +1,4 @@
-# Creazione di una nuova mappa
+# Partendo dal codice di template
 
-Codice di template:<br>
+Codice di partenza:<br>
 [Maps.js basic](https://github.com/mun3team/mun3code/blob/master/Home/Dati/Template/Maps.js)
